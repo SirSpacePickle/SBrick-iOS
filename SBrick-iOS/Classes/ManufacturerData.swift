@@ -1,6 +1,6 @@
 //
 //  ManufacturerData.swift
-//  SBrickTest
+//  SBrick-iOS
 //
 //  Created by SirSpacePickle on 4/3/17.
 //  Copyright © 2017 SirSpacePickle. All rights reserved.
